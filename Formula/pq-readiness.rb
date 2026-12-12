@@ -3,8 +3,8 @@ class PqReadiness < Formula
 
   desc "Check domains and codebases for post-quantum cryptography readiness"
   homepage "https://github.com/FarukValjevac/pq-readiness"
-  url "https://files.pythonhosted.org/packages/56/b0/eab9d4569b541e45a9d74aa1a537a78ed9cf23527f45f8bc78db40e6bf56/pq_readiness-1.10.0.tar.gz"
-  sha256 "016533bdf1b4ba66c2cfdbefd314bd5df7a44d7d8093dd5705fc7e520df7532c"
+  url "https://files.pythonhosted.org/packages/0e/c2/a1a3c2b1a64cc8b7f7198b53b695f2849bbb81e586e06cd33e575f2edbf5/pq_readiness-1.10.1.tar.gz"
+  sha256 "8bd08dcae783854ebf9688ae1d5558b84c2bf307172ff2004f8c84c5a51706e1"
   license "MIT"
 
   depends_on "cryptography"
