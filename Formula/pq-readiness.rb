@@ -3,8 +3,8 @@ class PqReadiness < Formula
 
   desc "Check domains and codebases for post-quantum cryptography readiness"
   homepage "https://github.com/FarukValjevac/pq-readiness"
-  url "https://files.pythonhosted.org/packages/d2/38/1ffe61fa47482158c5d8aa4c52c0e6a2af5aee9b598ef2155cb9d8044d21/pq_readiness-1.10.3.tar.gz"
-  sha256 "d91ae6f513b83661e5ac702bd6234b8cbff593e6d428711f021d2c7a8e670ca3"
+  url "https://files.pythonhosted.org/packages/fa/ea/6eea3bf7b249279148a2a09ee5e8b5683f9901bc0f7d00a15491f87aab28/pq_readiness-1.16.0.tar.gz"
+  sha256 "6171f713a4910a9bc674186f230ccee3d6fcc3555e5e36e9a22c92bb3e1c62a0"
   license "MIT"
 
   depends_on "cryptography"
@@ -12,8 +12,8 @@ class PqReadiness < Formula
   depends_on "python@3.15"
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   def install
