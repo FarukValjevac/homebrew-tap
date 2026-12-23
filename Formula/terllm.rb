@@ -3,9 +3,15 @@ class Terllm < Formula
 
   desc "Coding agent that runs on free LLM tiers and switches models when one runs out"
   homepage "https://github.com/FarukValjevac/TerLLM"
-  url "https://files.pythonhosted.org/packages/0b/aa/35b9678cf4339b7ba2020fa743791d1cf809ab8ee82f0d29a2f5ab851bad/terllm-0.3.0.tar.gz"
-  sha256 "73e2d4b6ddb1c2343e3cc4bf88c7d9d1bd35be8760bd23cc4e7d7b15fabe4598"
+  url "https://files.pythonhosted.org/packages/4d/4c/561a9b0e0ae5918524e84cc3abea98141fda44eb53edb07ee95b73dce8b1/terllm-0.6.2.tar.gz"
+  sha256 "c7e216929f0dae288ae3fb6bff0798369b60bec5244e35bfa3009d176ce9bb49"
   license "MIT"
+
+  bottle do
+    root_url "https://github.com/FarukValjevac/TerLLM/releases/download/v0.6.2"
+    sha256 cellar: :any, arm64_sequoia: "0eca00fde64f613d73832ce5084213cf887572ad307b5260562b8bcccca12090"
+    sha256 cellar: :any, x86_64_linux:  "2b0b51a766692fe166b01fac6d2e22a0c795fc5eda0bb63a8f35eada54a1f7c3"
+  end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
@@ -13,6 +19,13 @@ class Terllm < Formula
   depends_on "python@3.13"
 
   uses_from_macos "libffi"
+
+  pypi_packages exclude_packages: %w[sqlite-vec]
+
+  resource "aiosqlite" do
+    url "https://files.pythonhosted.org/packages/4e/8a/64761f4005f17809769d23e518d915db74e6310474e733e3593cfc854ef1/aiosqlite-0.22.1.tar.gz"
+    sha256 "043e0bd78d32888c0a9ca90fc788b38796843360c855a7262a532813133a0650"
+  end
 
   resource "annotated-doc" do
     url "https://files.pythonhosted.org/packages/0b/7d/bdbf3062e5dae31da8b3de1e3269110beb93d268df4a7f6d22b167c6cee0/annotated_doc-0.0.7.tar.gz"
@@ -55,8 +68,8 @@ class Terllm < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/33/44/5d37914469482422d81588e1fa7b887f4ce7766bff6cae20fa3c954f306e/filelock-4.6.1.tar.gz"
-    sha256 "b72b07931ad7e6033dd8c056d539727a97ada691de0b78cdc4c6cdc917fcc5c0"
+    url "https://files.pythonhosted.org/packages/fd/31/6a97257d2f6c287adae314ac5cdaf20fd89d700497daacbb16b9fa415b73/filelock-4.7.0.tar.gz"
+    sha256 "e8bd243a446fc6d5b72beaf66ea9c8fe861b9c9282cd22866c41e9899182c076"
   end
 
   resource "h11" do
@@ -110,8 +123,8 @@ class Terllm < Formula
   end
 
   resource "jiter" do
-    url "https://files.pythonhosted.org/packages/67/de/8dfd06a2153d8ab6a83a8ca8f8ae3ff860ce2fe324ee6a5d05294b621c2a/jiter-0.19.0.tar.gz"
-    sha256 "ba3064f8be276d7cfb83c2fb85c858be533da2c2f80f9b048c3781b45a57a195"
+    url "https://files.pythonhosted.org/packages/9a/20/8c1f26cf52b727ffa85be9d914f43ddc99c9480a92730590e558968ce637/jiter-0.21.0.tar.gz"
+    sha256 "7c16b3907517644790b72a5c1616096caf355a018ef4431273b15493ce0b1eb8"
   end
 
   resource "jsonpatch" do
@@ -130,18 +143,18 @@ class Terllm < Formula
   end
 
   resource "langchain" do
-    url "https://files.pythonhosted.org/packages/75/a1/0fd122b43291056eafa256d407711f693ec5c2594ded380722f1d77f82ca/langchain-1.7.0.tar.gz"
-    sha256 "3bc542540004ad1af9390593f774e16601068eb6e82e1f36364a3b89ef5d74d4"
+    url "https://files.pythonhosted.org/packages/97/c7/45904e7289783b3c4b25e8115b1ef6df8d52c6fd46f65c1a81ced609cec8/langchain-1.7.1.tar.gz"
+    sha256 "764a3f4827b328217d213df3f3e984bc3af2ea74644a3a9bcffecf6329931cd1"
   end
 
   resource "langchain-core" do
-    url "https://files.pythonhosted.org/packages/d9/4b/bf36b942e66edc5431fca80d1530a57957fff819d6c3494fce8373d52493/langchain_core-1.9.5.tar.gz"
-    sha256 "85b500f1b685dcd2999b4a34e5764d46f2bcd51c8c1266e1157f61dc8169b7a2"
+    url "https://files.pythonhosted.org/packages/bb/10/89255e189bf69f923d73f2c3a31755282c2f564359f08c11555a2b7080cf/langchain_core-1.9.6.tar.gz"
+    sha256 "da9ae579615a3b4fc03f98d8df7be08d5889efad06a08eb9fc96ab2020fb62ec"
   end
 
   resource "langchain-openai" do
-    url "https://files.pythonhosted.org/packages/7e/d3/940f665c6209ac96b6d3eeba7d610fb57bcf1f25998a1b8bac6ac5bce65a/langchain_openai-1.8.10.tar.gz"
-    sha256 "10417aff6366a9852cfb779ac657640a088344dab43a6273f5c8858dab801622"
+    url "https://files.pythonhosted.org/packages/e9/a4/581fb33674b0e428911823cdb17681d0d439b918dc45a4556ef0752aa187/langchain_openai-1.8.11.tar.gz"
+    sha256 "5d7c6f546685d3c6226d0fee2ed1ee979b9c3562ede93f24d691aa69392e2a9d"
   end
 
   resource "langchain-protocol" do
@@ -150,8 +163,8 @@ class Terllm < Formula
   end
 
   resource "langgraph" do
-    url "https://files.pythonhosted.org/packages/c6/32/86f41895bd3cba1bb3105ad116eb47f71d223910b80131e40365fa38e1e9/langgraph-1.3.4.tar.gz"
-    sha256 "12fe9c087979d74c9a17d18fc94c7fbe3599ca21ef5269d11a926ec2425bdc11"
+    url "https://files.pythonhosted.org/packages/f3/9e/666b7cb15c08ed3772041ac6f101cd9af162061aa90329866290033bac59/langgraph-1.3.5.tar.gz"
+    sha256 "13bd5c5a47b3a16b0b5b7eb8d760517f16033bd2d8af1a04377b0a0c03651636"
   end
 
   resource "langgraph-checkpoint" do
@@ -159,9 +172,14 @@ class Terllm < Formula
     sha256 "87a9431529b9d4ff65f5bbbf95bed9174a44ff392175931a263d584eda1af482"
   end
 
+  resource "langgraph-checkpoint-sqlite" do
+    url "https://files.pythonhosted.org/packages/5a/ab/0832a68b4c5ca0cb2546bbb75037725abbf54c95070f1fe66f923d3cd2fe/langgraph_checkpoint_sqlite-3.2.0.tar.gz"
+    sha256 "bd72610e87ffd2249a38f2ffc5f3ce9e457ce46cf5a020f96fbac96daffb0422"
+  end
+
   resource "langgraph-prebuilt" do
-    url "https://files.pythonhosted.org/packages/b5/51/e44110cba9383391e5fd41ff3a5832712f988bb9152a95f6ccb8e7b89bba/langgraph_prebuilt-1.1.3.tar.gz"
-    sha256 "7ee72332e925000e3d24d2d491dd0ebb9d3a44dbffe650185943b730a832cf6d"
+    url "https://files.pythonhosted.org/packages/33/27/92246f07cd718d2ab05f1b0bd618d47a20efd63b854690c04b4b175597c3/langgraph_prebuilt-1.2.0.tar.gz"
+    sha256 "be81b0cc2784ab3d67be52e3c1d63bcaceaff96d8545f67891b80ed4e90cf601"
   end
 
   resource "langgraph-sdk" do
@@ -170,8 +188,8 @@ class Terllm < Formula
   end
 
   resource "langsmith" do
-    url "https://files.pythonhosted.org/packages/9f/c8/18d24afc9844eaf12ba127dfe401ef37b4b0626fa8fc0fbdcfe4d796aff1/langsmith-0.17.0.tar.gz"
-    sha256 "fd30b7a7ead0acb29dc519bcb0ecdd77dd7374c264a7c3f5b88f6c8ecf475d20"
+    url "https://files.pythonhosted.org/packages/9e/48/22ee1172eeb9002a9071fe3e3c3caaf21cfa7ebf92abee809eb3baa5529e/langsmith-0.18.2.tar.gz"
+    sha256 "ecc1bf3518153a445e76380699470c3b8a3c60a7e9908e72d638403b02ed7dfd"
   end
 
   resource "markdown-it-py" do
@@ -195,8 +213,8 @@ class Terllm < Formula
   end
 
   resource "openai" do
-    url "https://files.pythonhosted.org/packages/c2/d6/32b74d54f2628c2b89855a2cfd0b04d039c0950eea39ef8b3f5a2d5de2ce/openai-3.71.0.tar.gz"
-    sha256 "073407078c37930ea0c81b73c52f663b8ca606725f4d1faab1200f1859c6e2c4"
+    url "https://files.pythonhosted.org/packages/a8/82/f4d18754e319b8624270c2203045458900114e8f5c552339c3bb86ed9b88/openai-3.74.1.tar.gz"
+    sha256 "d929e767ec9f855e329778ec1d2b10e6620808d7abe2665a70612ce3c33f63ba"
   end
 
   resource "ormsgpack" do
@@ -210,8 +228,8 @@ class Terllm < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/a2/2d/ee27732f2e2f29a14cbeaebfb5ffd4cd35e1d4336116dfc868c66b8868e6/platformdirs-4.15.1.tar.gz"
-    sha256 "37a065fca59e22cfaa8774a1782e1583323c7675f6c2561f69a015d6669f6251"
+    url "https://files.pythonhosted.org/packages/b8/8d/c3b0840a40572d99481fdec63432d5c628be59b9757f1c94252c6196a8b6/platformdirs-4.16.0.tar.gz"
+    sha256 "95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef"
   end
 
   resource "prompt-toolkit" do
@@ -245,8 +263,8 @@ class Terllm < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/d0/26/2cd27250d7c1734919a02a3a4db7212e4ea3615ccf24109d9f5bc4258692/regex-2026.12.10.tar.gz"
-    sha256 "85c33bab61df950b78b0084d72bd1ef636da68aaab453bd7a9852d3cbdb98c0f"
+    url "https://files.pythonhosted.org/packages/d9/ba/c90ca0c8ab62bd547a9d200c2402c19147c2247f5deb4e21701474398be0/regex-2026.12.19.tar.gz"
+    sha256 "a37cc60c211acc3964e62acea22188636f90c6d4a017e0b1adf171219f7ae724"
   end
 
   resource "requests" do
@@ -295,8 +313,8 @@ class Terllm < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/5f/3a/745090a9aa5928b932e875fb706eda9f957f9455d60c114400e9a23fbc02/typer-0.29.4.tar.gz"
-    sha256 "e28fb5e6b0c64359149bd670a79d3b3bd201136613ea94c85ef84c6c86e17ce6"
+    url "https://files.pythonhosted.org/packages/a8/84/3551659d0d3d54c329b8ac35754c17e4e1270f59910c2c1e5a13f7366d29/typer-0.29.5.tar.gz"
+    sha256 "10a9806f2b03a5579ab2ebce39c5daba9c268b61b1a3e485db040ea0e1342e68"
   end
 
   resource "typing-extensions" do
@@ -315,8 +333,8 @@ class Terllm < Formula
   end
 
   resource "uuid-utils" do
-    url "https://files.pythonhosted.org/packages/17/3a/f84d9705d5023f2ac6006c57d35063e727e21ba12ce108a545e179965718/uuid_utils-0.20.0.tar.gz"
-    sha256 "754182d6fddcf2fca3ee4c9172c8f36a8b1ea42c0a17528c51cfeb2233afdfc1"
+    url "https://files.pythonhosted.org/packages/52/f5/3ed2797f0ecbb663d7ea1e4094c1b0de073c52fb7d68c99c8fd96d61cb5e/uuid_utils-1.3.0.tar.gz"
+    sha256 "1c190a164ffaddfeb3ed5c2b01903b57330dd8857be7a63e05eda4e7c10c66b2"
   end
 
   resource "wcwidth" do
