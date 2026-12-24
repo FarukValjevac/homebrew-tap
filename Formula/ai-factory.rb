@@ -1,8 +1,8 @@
 class AiFactory < Formula
   desc "Team of AI agents that turns a product request into a tested app (Claude Code)"
   homepage "https://github.com/FarukValjevac/AI_Factory"
-  url "https://github.com/FarukValjevac/AI_Factory/archive/refs/tags/v0.21.0.tar.gz"
-  sha256 "1293d7ac70ab9f7b299b5fc6e9d0564fadb3687ebe5dcd5e222f472b1ade2213"
+  url "https://github.com/FarukValjevac/AI_Factory/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "48dd85e56b2cef015a126183baf16d93274d89a2b41c4605f4dcb77483d3fb95"
   license "MIT"
 
   depends_on "node"
