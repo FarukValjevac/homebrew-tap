@@ -3,14 +3,14 @@ class Terllm < Formula
 
   desc "Coding agent that runs on free LLM tiers and switches models when one runs out"
   homepage "https://github.com/FarukValjevac/TerLLM"
-  url "https://files.pythonhosted.org/packages/3e/2d/483e9ee8e015e49eb797ab0f7b4252eb95ff20e7063c2ffae93ea71ea92f/terllm-0.8.1.tar.gz"
-  sha256 "be945d66116596bc284be38c39981ed0aeb3d2a02b7bf53841697c86bc268d19"
+  url "https://files.pythonhosted.org/packages/50/cb/2a45914f5f9765fcbcd283a35dae53bc5303d047dd7e209ccb2225533676/terllm-0.8.2.tar.gz"
+  sha256 "1ebe50c5c516b3d73b57e41bfce5ab732f1c7c1ecda3d32ef8e4f8b2433c36cf"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/FarukValjevac/TerLLM/releases/download/v0.8.1"
-    sha256 cellar: :any, arm64_sequoia: "d42b12df04dda0ed0941b97848604a5bbcedd45c86169f7ff178d5133de3fb7d"
-    sha256 cellar: :any, x86_64_linux:  "bab2a24b19a0624990edb13fb2e5554807697dc8166b37b0b76f525e17edd164"
+    root_url "https://github.com/FarukValjevac/TerLLM/releases/download/v0.8.2"
+    sha256 cellar: :any, arm64_sequoia: "63ae9d2b786a9bdaf02bc1edfade8ddc42c2b67509fc89d62513dfb97abb8d48"
+    sha256 cellar: :any, x86_64_linux:  "3e7af03c1c071408b240cfd9d078b65f4c03fb3cecd7f77a2999dedff9ae56d4"
   end
 
   depends_on "pkgconf" => :build
@@ -263,8 +263,8 @@ class Terllm < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/d9/ba/c90ca0c8ab62bd547a9d200c2402c19147c2247f5deb4e21701474398be0/regex-2026.12.19.tar.gz"
-    sha256 "a37cc60c211acc3964e62acea22188636f90c6d4a017e0b1adf171219f7ae724"
+    url "https://files.pythonhosted.org/packages/07/c4/4f9c38260e34c1c27d95a58e3a9df2e8a5718aa97a9d909e9bedcb134219/regex-2026.12.23.tar.gz"
+    sha256 "eb23d2a9bb8380da2fd1020325c225f4d1131e748e965fce793b84b6b002fbbd"
   end
 
   resource "requests" do
