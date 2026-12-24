@@ -3,14 +3,14 @@ class Terllm < Formula
 
   desc "Coding agent that runs on free LLM tiers and switches models when one runs out"
   homepage "https://github.com/FarukValjevac/TerLLM"
-  url "https://files.pythonhosted.org/packages/4d/4c/561a9b0e0ae5918524e84cc3abea98141fda44eb53edb07ee95b73dce8b1/terllm-0.6.2.tar.gz"
-  sha256 "c7e216929f0dae288ae3fb6bff0798369b60bec5244e35bfa3009d176ce9bb49"
+  url "https://files.pythonhosted.org/packages/3e/2d/483e9ee8e015e49eb797ab0f7b4252eb95ff20e7063c2ffae93ea71ea92f/terllm-0.8.1.tar.gz"
+  sha256 "be945d66116596bc284be38c39981ed0aeb3d2a02b7bf53841697c86bc268d19"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/FarukValjevac/TerLLM/releases/download/v0.6.2"
-    sha256 cellar: :any, arm64_sequoia: "0eca00fde64f613d73832ce5084213cf887572ad307b5260562b8bcccca12090"
-    sha256 cellar: :any, x86_64_linux:  "2b0b51a766692fe166b01fac6d2e22a0c795fc5eda0bb63a8f35eada54a1f7c3"
+    root_url "https://github.com/FarukValjevac/TerLLM/releases/download/v0.8.1"
+    sha256 cellar: :any, arm64_sequoia: "d42b12df04dda0ed0941b97848604a5bbcedd45c86169f7ff178d5133de3fb7d"
+    sha256 cellar: :any, x86_64_linux:  "bab2a24b19a0624990edb13fb2e5554807697dc8166b37b0b76f525e17edd164"
   end
 
   depends_on "pkgconf" => :build
@@ -133,8 +133,8 @@ class Terllm < Formula
   end
 
   resource "jsonpointer" do
-    url "https://files.pythonhosted.org/packages/46/cb/2c3112a061a718d93866c2555dad1e9d53865e4703d0f3be550d252b277b/jsonpointer-3.12.tar.gz"
-    sha256 "7a3dcc11b64053eaa9c549e85e413f8d40a075215f793a331bed9182a14251ae"
+    url "https://files.pythonhosted.org/packages/db/9c/b1914e246ab90ff7eee219784af6251debfa22afd154178f914943aa698a/jsonpointer-3.13.tar.gz"
+    sha256 "55582f38c602adab3fb6866643d5aa60c5744c716f1aec98f943f3d5bccebf20"
   end
 
   resource "keyring" do
@@ -163,13 +163,13 @@ class Terllm < Formula
   end
 
   resource "langgraph" do
-    url "https://files.pythonhosted.org/packages/f3/9e/666b7cb15c08ed3772041ac6f101cd9af162061aa90329866290033bac59/langgraph-1.3.5.tar.gz"
-    sha256 "13bd5c5a47b3a16b0b5b7eb8d760517f16033bd2d8af1a04377b0a0c03651636"
+    url "https://files.pythonhosted.org/packages/c7/fd/8848ede49bf4ac61ab26aed865819c5a70dac7179f563fdb3ab6b6eb1458/langgraph-1.3.6.tar.gz"
+    sha256 "4e9efa2168ce3e9412f3f407c6c684d8a0356225a479a04f2359a41e377bb181"
   end
 
   resource "langgraph-checkpoint" do
-    url "https://files.pythonhosted.org/packages/bf/3f/a4491cf60b7ef241a34f345de5f37f9c3b7057e2fdc6a1e2a7b561fb4efd/langgraph_checkpoint-4.4.1.tar.gz"
-    sha256 "87a9431529b9d4ff65f5bbbf95bed9174a44ff392175931a263d584eda1af482"
+    url "https://files.pythonhosted.org/packages/81/0f/822beb731e1f4cd5170aad0ef31aac9cfd9fa3fd1c3255e509bf7ba808da/langgraph_checkpoint-4.4.2.tar.gz"
+    sha256 "7d2ed8f29b3432cec5051bb6980ba0c317849abd00e720f1b3ef81ba5e8fd680"
   end
 
   resource "langgraph-checkpoint-sqlite" do
@@ -213,8 +213,8 @@ class Terllm < Formula
   end
 
   resource "openai" do
-    url "https://files.pythonhosted.org/packages/a8/82/f4d18754e319b8624270c2203045458900114e8f5c552339c3bb86ed9b88/openai-3.74.1.tar.gz"
-    sha256 "d929e767ec9f855e329778ec1d2b10e6620808d7abe2665a70612ce3c33f63ba"
+    url "https://files.pythonhosted.org/packages/b5/6e/ef3676470109552dd10d01c767ac68cb1cdcf8cef4c0ec08509b9920d43c/openai-3.76.1.tar.gz"
+    sha256 "04d08c01d7ed55cee7adb92476b4832f17f153e361acd8c7beb7f719cde89201"
   end
 
   resource "ormsgpack" do
@@ -253,8 +253,8 @@ class Terllm < Formula
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
-    sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
+    url "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz"
+    sha256 "53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d"
   end
 
   resource "pyyaml" do
